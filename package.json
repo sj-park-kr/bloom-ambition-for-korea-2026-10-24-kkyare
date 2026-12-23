@@ -16,7 +16,7 @@
     "@anthropic-ai/sdk": "0.133.0",
     "maplibre-gl": "6.13.0",
     "motion": "14.1.0",
-    "next": "16.4.1",
+    "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-map-gl": "8.1.3",
